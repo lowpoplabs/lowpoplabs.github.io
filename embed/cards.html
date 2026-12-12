@@ -33,90 +33,90 @@
 const SITE = "https://sites.google.com/view/lowpoplabs";
 
 const PLUGINS = [
-  { name: "Deadfall", version: "1.0.0", kind: "Survival", section: "Rust server plugins",
+  { name: "Deadfall", title: "Deadfall", version: "1.0.0", kind: "Survival", section: "Rust server plugins",
     blurb: "<b>One finite winter per wipe.</b> Loot and scientists do not come back, the power is off, the cold deepens every day, and somewhere there is a way off the island that changes each wipe. Built for one player on their own server; works with two or three.",
     flyer: "https://lowpoplabs.github.io/flyers/Deadfall.html", umod: "", github: "https://github.com/lowpoplabs/Deadfall", status: "" },
 
-  { name: "FakeFriends", version: "0.21.7", kind: "NPC residents", section: "Rust server plugins",
+  { name: "FakeFriends", title: "Fake Friends", version: "0.21.7", kind: "NPC residents", section: "Rust server plugins",
     blurb: "Persistent, player-like <b>NPC residents</b> for low-pop servers: recurring characters with personas, play schedules, sleeper bodies, home regions and real deaths. Friendship not included.",
     flyer: "https://lowpoplabs.github.io/flyers/FakeFriends.html", umod: "", github: "https://github.com/lowpoplabs/FakeFriends", status: "" },
 
-  { name: "FarmersMarket", version: "0.1.1", kind: "Economy", section: "Rust server plugins",
+  { name: "FarmersMarket", title: "Farmers Market", version: "0.1.1", kind: "Economy", section: "Rust server plugins",
     blurb: "<b>Stallholder NPCs buy farm produce for scrap</b> and sell seeds and supplies. A daily limit and prices that dip when a stall is flooded keep it a steady income, not a fast one.",
     flyer: "https://lowpoplabs.github.io/flyers/FarmersMarket.html", umod: "", github: "https://github.com/lowpoplabs/FarmersMarket", status: "" },
 
-  { name: "FarmHand", version: "0.22.2", kind: "Economy", section: "Rust server plugins",
+  { name: "FarmHand", title: "Farm Hand", version: "0.22.2", kind: "Economy", section: "Rust server plugins",
     blurb: "<b>A hired worker who keeps your farm running</b> while you are away: planters, composter, animals, bees and the biofuel generator, with deliveries to the Farmers Market. Paid by the day in scrap, so it is an income with a running cost, not free money.",
     flyer: "https://lowpoplabs.github.io/flyers/FarmHand.html", umod: "", github: "https://github.com/lowpoplabs/FarmHand", status: "" },
 
-  { name: "HelpMenu", version: "1.0.4", kind: "Player UI", section: "Rust server plugins",
+  { name: "HelpMenu", title: "HelpMenu", version: "1.0.4", kind: "Player UI", section: "Rust server plugins",
     blurb: "A <b>/help</b> browser for every player-facing plugin on the server: descriptions, commands and how-to steps, filtered to what each player can actually use.",
     flyer: "https://lowpoplabs.github.io/flyers/HelpMenu.html", umod: "", github: "https://github.com/lowpoplabs/HelpMenu", status: "" },
 
-  { name: "IslandTaxi", version: "1.6.3", kind: "Transport", section: "Rust server plugins",
+  { name: "IslandTaxi", title: "Island Taxi", version: "1.6.3", kind: "Transport", section: "Rust server plugins",
     blurb: "<b>Dial a taxi from any phone</b>, pick a vehicle and a destination, get delivered. Boombox stations included.",
     flyer: "https://lowpoplabs.github.io/flyers/IslandTaxi.html", umod: "", github: "https://github.com/lowpoplabs/IslandTaxi", status: "" },
 
-  { name: "LockedCrate", version: "1.1.1", kind: "Loot", section: "Rust server plugins",
+  { name: "LockedCrate", title: "Locked Crate Bypass", version: "1.1.1", kind: "Loot", section: "Rust server plugins",
     blurb: "Swipe a <b>green keycard</b> to unlock a Hackable Locked Crate on the spot. Card durability burns like a door swipe.",
     flyer: "https://lowpoplabs.github.io/flyers/LockedCrate.html", umod: "", github: "https://github.com/lowpoplabs/LockedCrateBypass", status: "" },
 
-  { name: "LootableObjects", version: "1.1.2", kind: "Loot", section: "Rust server plugins",
+  { name: "LootableObjects", title: "LootableObjects", version: "1.1.2", kind: "Loot", section: "Rust server plugins",
     blurb: "Makes static world objects — <b>substation transformers</b> and the like — lootable, with configurable loot tables.",
     flyer: "https://lowpoplabs.github.io/flyers/LootableObjects.html", umod: "", github: "https://github.com/lowpoplabs/LootableObjects", status: "" },
 
-  { name: "PapersPlease", version: "1.4.6", kind: "Faction", section: "Rust server plugins",
+  { name: "PapersPlease", title: "Cobalt Papers Please", version: "1.4.6", kind: "Faction", section: "Rust server plugins",
     blurb: "<b>Cobalt checks your papers.</b> Reputation bands, monument checkpoints, roadblocks, forged IDs, vault sabotage and foot patrols. The island gets stricter as the wipe ages.",
     flyer: "https://lowpoplabs.github.io/flyers/PapersPlease.html", umod: "", github: "https://github.com/lowpoplabs/PapersPlease", status: "" },
 
-  { name: "PublicLockers", version: "0.2.0", kind: "Storage", section: "Rust server plugins",
+  { name: "PublicLockers", title: "Public Lockers", version: "0.2.0", kind: "Storage", section: "Rust server plugins",
     blurb: "<b>Rent a locker by the day</b> and open it from any locker terminal at a monument: one global stash per player. Rent is paid at the Public Works office, or in scrap at the terminal.",
     flyer: "https://lowpoplabs.github.io/flyers/PublicLockers.html", umod: "", github: "https://github.com/lowpoplabs/PublicLockers", status: "" },
 
-  { name: "PublicWorks", version: "2.12.0", kind: "Utilities", section: "Rust server plugins",
+  { name: "PublicWorks", title: "PublicWorks", version: "2.12.0", kind: "Utilities", section: "Rust server plugins",
     blurb: "A <b>Public Works office</b> on the island. Pay the clerk scrap to keep power, water, gas, trains and <b>Cobalt air cover</b> running — for everyone. Things break; somebody has to fix them.",
     flyer: "https://lowpoplabs.github.io/flyers/PublicWorks.html", umod: "", github: "https://github.com/lowpoplabs/PublicWorks", status: "" },
 
-  { name: "RustApartmentUnlock", version: "1.0.7", kind: "Housing", section: "Rust server plugins",
+  { name: "RustApartmentUnlock", title: "Apartment Complex Unlock", version: "1.0.7", kind: "Housing", section: "Rust server plugins",
     blurb: "The Apartment Complex without the turrets. <b>Renters furnish their own room</b> with live-preview placement; admins place deployables anywhere.",
     flyer: "https://lowpoplabs.github.io/flyers/RustApartmentUnlock.html", umod: "", github: "https://github.com/lowpoplabs/ApartmentComplexUnlock", status: "" },
 
-  { name: "RustQuests", version: "2.20.10", kind: "Story", section: "Rust server plugins",
+  { name: "RustQuests", title: "Rust Quests", version: "2.20.10", kind: "Story", section: "Rust server plugins",
     blurb: "<b>Story-driven quests</b>: hidden trader shops, lore notes, puzzles and hunting chains that change every wipe.",
     flyer: "https://lowpoplabs.github.io/flyers/RustQuests.html", umod: "", github: "https://github.com/lowpoplabs/RustQuests", status: "" },
 
-  { name: "Scrap4Scrap", version: "1.0.3", kind: "Economy", section: "Rust server plugins",
+  { name: "Scrap4Scrap", title: "Scrap4Scrap", version: "1.0.3", kind: "Economy", section: "Rust server plugins",
     blurb: "<b>A scrap-metal dealer for the Junkyard.</b> Haul in ore, components, engine parts and worn-out gear; the dealer weighs it and pays scrap by the kilo.",
     flyer: "https://lowpoplabs.github.io/flyers/Scrap4Scrap.html", umod: "", github: "https://github.com/lowpoplabs/Scrap4Scrap", status: "" },
 
-  { name: "Scrapbook", version: "0.5.2", kind: "Items", section: "Rust server plugins",
+  { name: "Scrapbook", title: "Scrapbook", version: "0.5.2", kind: "Items", section: "Rust server plugins",
     blurb: "A <b>pocket scrapbook</b>: collect pamphlets, photos and paper notes into a book, page through them, and pull fresh copies for frames or friends.",
     flyer: "https://lowpoplabs.github.io/flyers/Scrapbook.html", umod: "", github: "https://github.com/lowpoplabs/Scrapbook", status: "" },
 
-  { name: "BaandwidthFarms", version: "0.4.20", kind: "Virtual pet", section: "Off-grid & hardware",
+  { name: "BaandwidthFarms", title: "Baandwidth Farms", version: "0.4.20", kind: "Virtual pet", section: "Off-grid & hardware",
     blurb: "<b>A virtual pet that eats Wi-Fi and Bluetooth.</b> It lives on an ESP32-S3 touch watch, listens without ever connecting, and grows into one of seven animals depending on what it finds. Take it somewhere new to feed it something new.",
     flyer: "", umod: "", github: "https://github.com/lowpoplabs/VirtualPet", status: "", link: "https://lowpoplabs.github.io/VirtualPet/", linkLabel: "Install" },
 
-  { name: "BaandwidthFarmsAndroid", version: "0.3.0", kind: "Virtual pet", section: "Off-grid & hardware",
+  { name: "BaandwidthFarmsAndroid", title: "Baandwidth Farms for Android", version: "0.3.0", kind: "Virtual pet", section: "Off-grid & hardware",
     blurb: "<b>The Wi-Fi and Bluetooth eating pet, on an Android phone.</b> The same pet as the watch, built from the same code. It listens in the background without ever connecting, has no internet permission, and grows into one of seven animals depending on what it finds.",
     flyer: "", umod: "", github: "https://github.com/lowpoplabs/VirtualPet-Android", status: "", link: "https://lowpoplabs.github.io/VirtualPet/#install-android", linkLabel: "Install" },
 
-  { name: "CabinNet", version: "0.1.1", kind: "Off-grid appliance", section: "Off-grid & hardware",
+  { name: "CabinNet", title: "CabinNet", version: "0.1.1", kind: "Off-grid appliance", section: "Off-grid & hardware",
     blurb: "<b>An off-grid library in a Pelican case</b>: Wikipedia, films, ebooks and 6,800 retro games on a Fitlet2, its own Wi-Fi, a 12V LiFePO4 pack, and a live battery readout. Build notes, configs and every decision record.",
     flyer: "", umod: "", github: "https://github.com/lowpoplabs/CabinNet", status: "" },
 
-  { name: "nr-bridge", version: "0.3.0", kind: "VR · DLSS 5", section: "VR & graphics",
+  { name: "nr-bridge", title: "nr-bridge", version: "0.3.0", kind: "VR · DLSS 5", section: "VR & graphics",
     blurb: "<b>DLSS 5 Neural Rendering on the headset image</b> of VR games. An OpenXR layer plus an OpenVR front end, a per-user installer, live-reload tuning. BONELAB and BONEWORKS so far.",
     flyer: "", umod: "", github: "https://github.com/lowpoplabs/nr-bridge", status: "" },
 ];
 </script>
 <!-- ═══════════════════════ nothing below needs editing ═══════════════════════ -->
 
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&family=Oswald:wght@600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
   :root{--ink:#221c15;--panel:#2b241b;--panel2:#322a20;--line:#453a2b;--cobalt:#d14b28;--cobalt-dim:#8a3a22;--amber:#d9a441;
     --head:#eae2d1;--body:#b0a48e;--mute:#7d715c;--green:#8fae5a;
-    --display:"Anton","Haettenschweiler",Impact,"Arial Narrow",sans-serif;--mono:"Share Tech Mono","Consolas",monospace;--sans:"Barlow","Segoe UI",Arial,sans-serif}
+    --display:"Anton","Haettenschweiler",Impact,"Arial Narrow",sans-serif;--title:"Oswald","Arial Narrow",Arial,sans-serif;--mono:"Share Tech Mono","Consolas",monospace;--sans:"Barlow","Segoe UI",Arial,sans-serif}
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{background:var(--ink);color:var(--body);font-family:var(--sans)}
   .wrap{padding:26px 36px 36px}
@@ -134,8 +134,8 @@ const PLUGINS = [
   .k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--amber);text-transform:uppercase;display:flex;gap:10px;align-items:center;position:relative}
   .st{display:inline-block;border:1px solid;padding:1px 6px}
   .st.umod{color:var(--green)}.st.pending{color:var(--cobalt)}
-  h3{font-family:var(--display);font-size:24px;letter-spacing:.5px;color:var(--head);margin:10px 0 2px;text-transform:uppercase;position:relative;word-break:break-word;padding-right:56px}
-  h3.long{font-size:19px;letter-spacing:.3px}
+  h3{font-family:var(--title);font-weight:600;font-size:23px;letter-spacing:.04em;line-height:1.15;color:var(--head);margin:10px 0 2px;text-transform:uppercase;position:relative;overflow-wrap:break-word;padding-right:56px}
+  h3.long{font-size:19px}
   .ver{font-family:var(--mono);font-size:11px;color:var(--mute);letter-spacing:.1em}
   p{font-size:14px;line-height:1.5;color:var(--body);margin:10px 0 14px;flex:1}
   p b{color:var(--head);font-weight:600}
@@ -169,7 +169,7 @@ const PLUGINS = [
     el.style.animationDelay = (i * 0.06) + "s";
     el.innerHTML = `
       <div class="k"><span>${p.kind || "Rust plugin"}</span>${p.status && BADGE[p.status] ? `<span class="st ${p.status}">${BADGE[p.status]}</span>` : ""}</div>
-      <h3 class="${p.name.length > 14 ? "long" : ""}">${p.name}</h3>
+      <h3 class="${(p.title || p.name).length > 14 ? "long" : ""}">${p.title || p.name}</h3>
       <div class="ver">v${p.version}</div>
       <p>${p.blurb}</p>
       <div class="row">
